@@ -2,6 +2,8 @@
 
 I turned a moonlit Santa picture into a little flappy-style game. You fly the sleigh, dodge the pines and try not to wreck Christmas.
 
+<img width="720" height="452" alt="1218be7c-a191-4124-a78e-488965b88340_thumb" src="https://github.com/user-attachments/assets/0720f9dd-3801-409d-aee6-649f075cf2c4" />
+
 ## How to play
 - Click, tap, Space or Up arrow to fly
 - Let go and you'll drop
